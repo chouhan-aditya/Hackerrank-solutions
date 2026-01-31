@@ -1,6 +1,9 @@
-num  = int(input())
+n = int(input())
 
-if num = % 2 ! = 0 :
-  output("even number")
-  else:
-output("odd number")
+if n % 2 != 0 :
+    print("excellent")
+else : 
+    if 10  <= n <= 20 :
+     print("passed")  
+    else:
+       print("failed")
